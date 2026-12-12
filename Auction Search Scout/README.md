@@ -261,3 +261,7 @@ Single lot by ID. Returns the `Lot` object or `404`.
 - **Image optimization pipeline** — use Next.js `<Image>` with a proper image CDN instead of raw Unsplash URLs.
 - **Loading skeleton for modal** — the detail modal shows instantly from in-memory data, but a `/lots/:id` fetch
   would benefit from a loading state.
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).

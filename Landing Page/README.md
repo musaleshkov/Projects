@@ -217,7 +217,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for development workflow and code conve
 
 ## 📄 License
 
-Private project — all rights reserved.
+This project is licensed under the [MIT License](./LICENSE).
 
 ---
 
