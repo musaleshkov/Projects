@@ -1,0 +1,24 @@
+# Vending Machine Implementation Plan
+
+- [x] Scaffold the React client and mock API
+- [x] Define product and coin types
+- [x] Implement `GET /api/products`
+- [x] Implement product validation
+- [x] Implement coin insertion and balance
+- [x] Implement purchase and change calculation
+- [x] Add a finite cashbox and exact-change protection
+- [x] Implement reset and returned coins
+- [x] Implement local product CRUD
+- [x] Add a responsive layout and accessible feedback
+- [x] Add domain, reducer, and UI tests
+- [x] Add project documentation and continuous integration
+- [x] Serve the production client and API from one process
+- [x] Verify lint, tests, and production build
+- [x] Share domain logic between the client and server (`shared/domain`)
+- [x] Implement server-side product CRUD with atomic file persistence
+- [x] Implement server-side product image catalog CRUD
+- [x] Implement a server-authoritative purchase endpoint
+- [x] Persist the cashbox and stock across restarts
+- [x] Wire the client to the server for CRUD, purchase, and cashbox
+- [x] Add image-catalog management to the inventory view
+- [x] Update documentation for the server-backed architecture
